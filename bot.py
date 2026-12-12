@@ -9,9 +9,11 @@ TITLE = "Daily repository status"
 MARKER = "<!-- daily-issue-report:v1 -->"
 
 
-def api(method, path, payload=None):
+def api(method, path, payload=None, *, public=False):
     """Call the current repository's REST API without logging credentials."""
     url = f"{os.environ['GITHUB_API_URL']}/repos/{os.environ['GITHUB_REPOSITORY']}{path}"
+    if public:
+        url = os.environ["GITHUB_API_URL"] + path
     headers = {
         "Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
         "Accept": "application/vnd.github+json",
@@ -23,7 +25,7 @@ def api(method, path, payload=None):
         with urlopen(request, timeout=30) as response:
             return json.load(response)
     except HTTPError as error:
-        raise SystemExit(f"GitHub {method} {path} failed (HTTP {error.code})") from error
+        raise RuntimeError(f"GitHub {method} {path} failed (HTTP {error.code})") from error
 
 
 def open_issues():
@@ -37,6 +39,43 @@ def open_issues():
         if len(rows) < 100:
             return
         page += 1
+
+
+def public_pages(path):
+    """Read all pages for public portfolio data."""
+    page = 1
+    while True:
+        rows = api("GET", f"{path}&per_page=100&page={page}", public=True)
+        yield from rows
+        if len(rows) < 100:
+            break
+        page += 1
+
+
+def portfolio():
+    """Only publish aggregate counts for public, active repositories."""
+    home = os.environ["GITHUB_REPOSITORY"]
+    owner = home.split("/")[0]
+    lines = ["### Public projects", "| Project | Open issues | Open PRs |",
+             "|---|---:|---:|"]
+    for repo in public_pages(f"/users/{owner}/repos?type=owner&sort=full_name"):
+        name = repo["full_name"]
+        if (repo["private"] or repo["archived"] or repo["disabled"]
+                or name == home or repo["owner"]["login"] != owner):
+            continue
+        issues = pulls = 0
+        try:
+            for item in public_pages(f"/repos/{name}/issues?state=open"):
+                if "pull_request" in item:
+                    pulls += 1
+                else:
+                    issues += 1
+        except RuntimeError as error:
+            print(error)
+            lines.append(f"| {name} | unavailable | unavailable |")
+            continue
+        lines.append(f"| [{repo['name']}](https://github.com/{name}) | {issues} | {pulls} |")
+    return "\n".join(lines)
 
 
 def main():
@@ -57,8 +96,9 @@ def main():
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     body = (
         f"{MARKER}\nUpdated {now}\n\n"
-        f"- Open issues excluding this report: **{count}**\n"
+        f"- Profile repo open issues excluding this report: **{count}**\n"
         f"- Unassigned issues: **{unassigned}**\n\n"
+        f"{portfolio()}\n\n"
         "_Automatically refreshed. Put discussion in comments._"
     )
     print(body)

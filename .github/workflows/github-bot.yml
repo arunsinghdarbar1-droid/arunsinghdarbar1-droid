@@ -2,7 +2,7 @@ name: Daily issue report
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/github-bot.yml', 'bot.py']
+    paths: ['.github/workflows/github-bot.yml', 'bot.py', 'test_bot.py']
   schedule:
     - cron: '30 13 * * *' # 13:30 UTC = 19:00 IST
   workflow_dispatch:
@@ -28,6 +28,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Test report logic
+        run: GITHUB_STEP_SUMMARY="" python3 -m unittest -v test_bot
       - name: Check open issues
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

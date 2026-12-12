@@ -1,0 +1,35 @@
+name: Daily issue report
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/github-bot.yml', 'bot.py']
+  schedule:
+    - cron: '30 13 * * *' # 13:30 UTC = 19:00 IST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Preview only (no issue changes)
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: daily-issue-report
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check open issues
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DRY_RUN: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        run: python3 bot.py

@@ -1,0 +1,23 @@
+name: RoleLens tests
+on:
+  push:
+    paths: ['RoleLens/**', '.github/workflows/rolelens.yml', 'app.py', 'index.html', 'test_app.py', 'requirements.txt', 'browser_test.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: |
+          if [ -d RoleLens ]; then cd RoleLens; fi
+          pip install -r requirements.txt playwright reportlab
+          python -m unittest -v
+          python browser_test.py

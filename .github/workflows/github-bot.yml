@@ -1,5 +1,7 @@
 name: Daily issue report
 on:
+  pull_request:
+    paths: ['.github/workflows/github-bot.yml', 'bot.py', 'test_bot.py']
   push:
     branches: [main]
     paths: ['.github/workflows/github-bot.yml', 'bot.py', 'test_bot.py']
@@ -14,18 +16,38 @@ on:
 
 permissions:
   contents: read
-  issues: write
+
 
 concurrency:
   group: daily-issue-report
   cancel-in-progress: false
 
 jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Measure bot coverage
+        run: |
+          python3 -m venv "$RUNNER_TEMP/cov"
+          source "$RUNNER_TEMP/cov/bin/activate"
+          python -m pip install "coverage>=7.6,<8"
+          GITHUB_STEP_SUMMARY="" python -m coverage run --source=bot -m unittest -v test_bot
+          python -m coverage report --format=markdown >> "$GITHUB_STEP_SUMMARY"
+
   report:
+    needs: coverage
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      issues: write
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - name: Test report logic
@@ -35,3 +57,35 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DRY_RUN: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
         run: python3 bot.py
+
+  notify:
+    needs: [coverage, report]
+    if: always() && github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions: {}
+    steps:
+      - name: Send optional Telegram status
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RESULT: ${{ needs.report.result }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          env = os.environ
+          if not env["TOKEN"] or not env["CHAT"]:
+              print("Telegram disabled. Missing repository secrets.")
+              raise SystemExit(0)
+          link = f"https://github.com/{env['GITHUB_REPOSITORY']}/actions/runs/{env['GITHUB_RUN_ID']}"
+          payload = {"chat_id": env["CHAT"], "text": f"GitHub daily report: {env['RESULT']}\n{link}"}
+          try:
+              request = urllib.request.Request(
+                  f"https://api.telegram.org/bot{env['TOKEN']}/sendMessage",
+                  data=json.dumps(payload).encode(), headers={"Content-Type": "application/json"})
+              with urllib.request.urlopen(request, timeout=15) as response:
+                  if not json.load(response).get("ok"):
+                      raise ValueError()
+          except Exception:
+              raise SystemExit("Telegram delivery failed. Check bot access and secrets.") from None
+          PY

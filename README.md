@@ -2,9 +2,27 @@
 
 **B.Tech in Artificial Intelligence & Machine Learning · Aspiring AI/ML Engineer**
 
-I build Python applications and explore how recommendation systems work. My latest project, [RoleLens](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher), shows which skills in a resume match a job description and where the gaps are.
+<img src="assets/intro.svg" width="100%" alt="Python, machine learning and recommender systems">
 
-[LinkedIn](https://www.linkedin.com/in/arunsinghpanwar1/) · [All repositories](https://github.com/arunsinghdarbar1-droid?tab=repositories)
+I’m Arun, an AI/ML student from Madhya Pradesh. I build tools that explain why a job or a movie matches someone’s interests. I’m looking for AI/ML internship opportunities.
+
+[LinkedIn](https://www.linkedin.com/in/arunsinghpanwar1/) · [Repositories](https://github.com/arunsinghdarbar1-droid?tab=repositories) · [GitHub automation](https://github.com/arunsinghdarbar1-droid/arunsinghdarbar1-droid/blob/main/bot.py)
+
+## 📌 Featured projects
+
+<p align="center">
+<a href="https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher"><img width="49%" src="assets/lens.svg" alt="RoleLens resume analyzer"></a>
+<a href="https://github.com/arunsinghdarbar1-droid/Hybrid-AI-Movie-Recommendation-System"><img width="49%" src="assets/movie.svg" alt="Hybrid movie recommender"></a>
+</p>
+
+[Explore the ranking evaluation](https://github.com/arunsinghdarbar1-droid/Hybrid-AI-Movie-Recommendation-System/blob/main/evaluate.py) · [View RoleLens browser tests](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher/blob/main/browser_test.py)
+
+| Project | More projects |
+| --- | --- |
+| [Iris Flower Classifier](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier) | Predicts the flower species from four measurements using a Random Forest. |
+| [Student Performance Analyzer](https://github.com/arunsinghdarbar1-droid/Student-Performance-Analyzer) | Calculates grades and generates reports from student records. |
+| [Infinity Racers](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash) | A browser racing game with lane changes and nitro boosts. |
+
 
 ## 🔭 Current focus
 
@@ -14,6 +32,8 @@ I build Python applications and explore how recommendation systems work. My late
 
 ## 🛠️ Tools I use
 
+<img width="65%" src="assets/stack.svg" alt="Python, NumPy, pandas, scikit-learn, FastAPI, JavaScript, Git and GitHub Actions">
+
 | Area | Tools |
 | --- | --- |
 | Programming | Python, JavaScript |
@@ -21,16 +41,6 @@ I build Python applications and explore how recommendation systems work. My late
 | Machine learning | scikit-learn, TF-IDF, cosine similarity, truncated SVD |
 | Apps and APIs | FastAPI, Streamlit, Tkinter |
 | Testing and automation | pytest, Playwright, GitHub Actions |
-
-## 📌 Featured projects
-
-| Project | What it does |
-| --- | --- |
-| [RoleLens](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher) | Compares resumes with job descriptions and highlights missing skills. |
-| [Hybrid Movie Recommender](https://github.com/arunsinghdarbar1-droid/Hybrid-AI-Movie-Recommendation-System) | Combines movie genres and rating patterns to recommend films. |
-| [Iris Flower Classifier](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier) | Predicts the flower species from four measurements using a Random Forest. |
-| [Student Performance Analyzer](https://github.com/arunsinghdarbar1-droid/Student-Performance-Analyzer) | Calculates grades and generates reports from student records. |
-| [Infinity Racers](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash) | A browser racing game with lane changes and nitro boosts. |
 
 ### How my movie recommender works
 
@@ -46,7 +56,9 @@ flowchart TD
     H --> R[Movie recommendations]
 ```
 
-[Explore the ranking evaluation](https://github.com/arunsinghdarbar1-droid/Hybrid-AI-Movie-Recommendation-System/blob/main/evaluate.py) · [View RoleLens browser tests](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher/blob/main/browser_test.py)
+## 📊 Portfolio activity
+
+[![31 pull requests merged across my repositories, 1–13 December 2026 UTC](assets/activity.svg)](https://github.com/pulls?q=is%3Apr+is%3Amerged+user%3Aarunsinghdarbar1-droid+merged%3A2026-12-01..2026-12-13)
 
 ## 📚 Learning roadmap
 
@@ -57,3 +69,4 @@ flowchart TD
 ## 🤝 Connect
 
 I'm open to AI/ML internships and feedback on my projects. [Connect with me on LinkedIn](https://www.linkedin.com/in/arunsinghpanwar1/).
+

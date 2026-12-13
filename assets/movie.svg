@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="188" viewBox="0 0 430 188" font-family="DejaVu Sans,Arial,sans-serif"><rect width="430" height="188" rx="16" fill="#101c31"/>
+ <circle cx="395" cy="-8" r="109" fill="#c8aeff" opacity=".07"/>
+ <text x="21" y="32" font-size="13" font-weight="bold" letter-spacing="1.7" fill="#c8aeff">02   /   RANKING</text>
+ <text x="20" y="71" font-size="28" font-weight="bold" fill="white">Movie Recommender</text>
+ <g fill="#d3e0f0" font-size="16"><text x="21" y="104">Combine viewing preferences</text><text x="21" y="127">with movie metadata.</text></g>
+ <text x="21" y="166" font-size="14" fill="#c8aeff" font-weight="bold">View repository  ↗</text><rect x="320" y="96" width="13" height="59" rx="6" fill="#c8aeff" opacity="1.0"/><rect x="340" y="109" width="13" height="46" rx="6" fill="#c8aeff" opacity="0.87"/><rect x="360" y="121" width="13" height="34" rx="6" fill="#c8aeff" opacity="0.74"/><rect x="380" y="132" width="13" height="23" rx="6" fill="#c8aeff" opacity="0.61"/><rect x="400" y="142" width="13" height="13" rx="6" fill="#c8aeff" opacity="0.48"/></svg>

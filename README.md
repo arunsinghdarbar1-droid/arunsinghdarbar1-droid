@@ -42,19 +42,24 @@ I’m Arun, an AI/ML student from Madhya Pradesh. I build tools that explain why
 | Apps and APIs | FastAPI, Streamlit, Tkinter |
 | Testing and automation | pytest, Playwright, GitHub Actions |
 
-### How my movie recommender works
+### How RoleLens matches a resume to jobs
+
+I built [RoleLens](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher) to help applicants see why a role matches their skills. Users can review details extracted from a PDF, DOCX or TXT resume, then compare their profile with sample roles or paste a real job description.
 
 ```mermaid
 flowchart TD
-    U[Streamlit dashboard] --> A[FastAPI]
-    A --> C[Content-based filtering]
-    A --> F[Collaborative filtering]
-    D[MovieLens data] --> C
-    D --> F
-    C --> H[Hybrid ranking]
-    F --> H
-    H --> R[Movie recommendations]
+    A[Upload a resume] --> B[Review auto-filled profile]
+    B --> C[Compare profile with job descriptions]
+    C --> D[Skill coverage]
+    C --> E[TF-IDF cosine similarity]
+    D --> F[Rank job matches]
+    E --> F
+    F --> G[Show skill gaps and practice ideas]
 ```
+
+The score combines **70% skill coverage** with **30% text similarity**. If RoleLens recognizes no skills in a job description, it uses text similarity alone.
+
+**Example** — A profile lists Python, SQL, Excel and Power BI. If a Data Analyst role also asks for statistics, RoleLens highlights that gap and suggests a practice project.
 
 ## 📊 Portfolio activity
 

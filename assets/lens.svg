@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="188" viewBox="0 0 430 188" font-family="DejaVu Sans,Arial,sans-serif"><rect width="430" height="188" rx="16" fill="#101c31"/>
+ <circle cx="395" cy="-8" r="109" fill="#61e6be" opacity=".07"/>
+ <text x="21" y="32" font-size="13" font-weight="bold" letter-spacing="1.7" fill="#61e6be">01   /   NLP</text>
+ <text x="20" y="71" font-size="28" font-weight="bold" fill="white">RoleLens</text>
+ <g fill="#d3e0f0" font-size="16"><text x="21" y="104">Compare a resume with a job</text><text x="21" y="127">and spot missing skills.</text></g>
+ <text x="21" y="166" font-size="14" fill="#61e6be" font-weight="bold">View repository  ↗</text><g transform="translate(351 79)" fill="none" stroke="#61e6be"><circle r="39" stroke-width="2" opacity=".3"/><circle r="27" stroke-width="7" stroke-dasharray="120 50" transform="rotate(-85)"/><path d="M-10 0l7 7 14-15" stroke-width="4"/><path d="M27 28l19 19" stroke-width="8" stroke-linecap="round"/></g></svg>

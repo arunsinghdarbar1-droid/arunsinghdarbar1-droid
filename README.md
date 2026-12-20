@@ -8,6 +8,12 @@ I’m Arun, an AI/ML student from Madhya Pradesh. I build reproducible Python ap
 
 [LinkedIn](https://www.linkedin.com/in/arunsinghpanwar1/) · [Repositories](https://github.com/arunsinghdarbar1-droid?tab=repositories) · [GitHub automation](https://github.com/arunsinghdarbar1-droid/arunsinghdarbar1-droid/blob/main/bot.py)
 
+## Selected engineering projects
+
+**Recommendation systems · Applied machine learning · Python applications**
+
+Each project below links to its source repository, where implementation details and available tests can be reviewed.
+
 ## 📌 Featured projects
 
 <p align="center">
@@ -68,9 +74,9 @@ The score combines **70% skill coverage** with **30% text similarity**. If RoleL
 
 **Example** — A profile lists Python, SQL, Excel and Power BI. If a Data Analyst role also asks for statistics, RoleLens highlights that gap and suggests a practice project.
 
-## 📊 Portfolio activity
+## Portfolio activity
 
-[![31 pull requests merged across my repositories, 1–13 December 2026 UTC](assets/activity.svg)](https://github.com/pulls?q=is%3Apr+is%3Amerged+user%3Aarunsinghdarbar1-droid+merged%3A2026-12-01..2026-12-13)
+[Browse merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+user%3Aarunsinghdarbar1-droid) · [Explore repositories](https://github.com/arunsinghdarbar1-droid?tab=repositories)
 
 ## 📚 Learning roadmap
 

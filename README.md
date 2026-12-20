@@ -31,6 +31,10 @@ Each project below links to its source repository, where implementation details 
 | [Infinity Racers](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash) | A browser racing game with lane changes and nitro boosts. |
 
 
+## Recent work — December 2026
+
+**Data quality intelligence (in development)** — CSV profiling, missing-value and duplicate detection, explainable quality scoring, and unsupervised anomaly detection with Isolation Forest. The initial implementation passed CI; advanced reporting and visualization are under review. Source is not public yet.
+
 ## Engineering practices
 
 - Feature branches and pull requests for incremental development.
@@ -51,7 +55,7 @@ Each project below links to its source repository, where implementation details 
 | --- | --- |
 | Programming | Python, JavaScript |
 | Data analysis | NumPy, pandas |
-| Machine learning | scikit-learn, TF-IDF, cosine similarity, truncated SVD |
+| Machine learning | scikit-learn, Isolation Forest, TF-IDF, cosine similarity, truncated SVD |
 | Apps and APIs | FastAPI, Streamlit, Tkinter |
 | Testing and automation | pytest, Playwright, GitHub Actions |
 

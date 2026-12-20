@@ -4,7 +4,7 @@
 
 <img src="assets/intro.svg" width="100%" alt="Python, machine learning and recommender systems">
 
-I’m Arun, an AI/ML student from Madhya Pradesh. I build tools that explain why a job or a movie matches someone’s interests. I’m looking for AI/ML internship opportunities.
+I’m Arun, an AI/ML student from Madhya Pradesh. I build reproducible Python applications for recommendation systems, machine learning and data analysis, with an emphasis on explainable results and automated testing. I’m looking for AI/ML internship opportunities.
 
 [LinkedIn](https://www.linkedin.com/in/arunsinghpanwar1/) · [Repositories](https://github.com/arunsinghdarbar1-droid?tab=repositories) · [GitHub automation](https://github.com/arunsinghdarbar1-droid/arunsinghdarbar1-droid/blob/main/bot.py)
 
@@ -17,13 +17,19 @@ I’m Arun, an AI/ML student from Madhya Pradesh. I build tools that explain why
 
 [Explore the ranking evaluation](https://github.com/arunsinghdarbar1-droid/Hybrid-AI-Movie-Recommendation-System/blob/main/evaluate.py) · [View RoleLens browser tests](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher/blob/main/browser_test.py)
 
-| Project | More projects |
+| Project | Engineering focus |
 | --- | --- |
 | [Multiagent Travel Planner](https://github.com/arunsinghdarbar1-droid/multiagent-travel-planner) | Offline budget-constrained itinerary optimization using deterministic Python agents; includes accounting and capacity regression tests. |
 | [Iris Flower Classifier](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier) | Predicts the flower species from four measurements using a Random Forest. |
 | [Student Performance Analyzer](https://github.com/arunsinghdarbar1-droid/Student-Performance-Analyzer) | Calculates grades and generates reports from student records. |
 | [Infinity Racers](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash) | A browser racing game with lane changes and nitro boosts. |
 
+
+## Engineering practices
+
+- Feature branches and pull requests for incremental development.
+- Regression tests for input validation and core application behavior.
+- Reproducible evaluation and explicit limitations for ML models.
 
 ## 🔭 Current focus
 

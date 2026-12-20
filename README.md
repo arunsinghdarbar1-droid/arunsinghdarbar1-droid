@@ -4,9 +4,15 @@
 
 <img src="assets/intro.svg" width="100%" alt="Python, machine learning and recommender systems">
 
-I’m Arun, an AI/ML student from Madhya Pradesh. I build tools that explain why a job or a movie matches someone’s interests. I’m looking for AI/ML internship opportunities.
+I’m Arun, an AI/ML student from Madhya Pradesh. I build reproducible Python applications for recommendation systems, machine learning and data analysis, with an emphasis on explainable results and automated testing. I’m looking for AI/ML internship opportunities.
 
 [LinkedIn](https://www.linkedin.com/in/arunsinghpanwar1/) · [Repositories](https://github.com/arunsinghdarbar1-droid?tab=repositories) · [GitHub automation](https://github.com/arunsinghdarbar1-droid/arunsinghdarbar1-droid/blob/main/bot.py)
+
+## Selected engineering projects
+
+**Recommendation systems · Applied machine learning · Python applications**
+
+Each project below links to its source repository, where implementation details and available tests can be reviewed.
 
 ## 📌 Featured projects
 
@@ -17,13 +23,19 @@ I’m Arun, an AI/ML student from Madhya Pradesh. I build tools that explain why
 
 [Explore the ranking evaluation](https://github.com/arunsinghdarbar1-droid/Hybrid-AI-Movie-Recommendation-System/blob/main/evaluate.py) · [View RoleLens browser tests](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher/blob/main/browser_test.py)
 
-| Project | More projects |
+| Project | Engineering focus |
 | --- | --- |
 | [Multiagent Travel Planner](https://github.com/arunsinghdarbar1-droid/multiagent-travel-planner) | Offline budget-constrained itinerary optimization using deterministic Python agents; includes accounting and capacity regression tests. |
 | [Iris Flower Classifier](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier) | Predicts the flower species from four measurements using a Random Forest. |
 | [Student Performance Analyzer](https://github.com/arunsinghdarbar1-droid/Student-Performance-Analyzer) | Calculates grades and generates reports from student records. |
 | [Infinity Racers](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash) | A browser racing game with lane changes and nitro boosts. |
 
+
+## Engineering practices
+
+- Feature branches and pull requests for incremental development.
+- Regression tests for input validation and core application behavior.
+- Reproducible evaluation and explicit limitations for ML models.
 
 ## 🔭 Current focus
 
@@ -62,9 +74,9 @@ The score combines **70% skill coverage** with **30% text similarity**. If RoleL
 
 **Example** — A profile lists Python, SQL, Excel and Power BI. If a Data Analyst role also asks for statistics, RoleLens highlights that gap and suggests a practice project.
 
-## 📊 Portfolio activity
+## Portfolio activity
 
-[![31 pull requests merged across my repositories, 1–13 December 2026 UTC](assets/activity.svg)](https://github.com/pulls?q=is%3Apr+is%3Amerged+user%3Aarunsinghdarbar1-droid+merged%3A2026-12-01..2026-12-13)
+[Browse merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+user%3Aarunsinghdarbar1-droid) · [Explore repositories](https://github.com/arunsinghdarbar1-droid?tab=repositories)
 
 ## 📚 Learning roadmap
 

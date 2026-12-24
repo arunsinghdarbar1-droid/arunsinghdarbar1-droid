@@ -10,9 +10,9 @@ I’m Arun, an AI/ML student from Madhya Pradesh. I build reproducible Python ap
 
 ## Selected engineering projects
 
-**Recommendation systems · Applied machine learning · Python applications**
+**Recommendation systems · Applied machine learning · Data quality · Python applications**
 
-Each project below links to its source repository, where implementation details and available tests can be reviewed.
+Each project links to its source repository, where implementation details and available tests can be reviewed.
 
 ## 📌 Featured projects
 
@@ -25,15 +25,11 @@ Each project below links to its source repository, where implementation details 
 
 | Project | Engineering focus |
 | --- | --- |
+| [AI Data Quality & Anomaly Detection](https://github.com/arunsinghdarbar1-droid/AI-Data-Quality-Anomaly-Detection) | CSV profiling, data-quality checks, Isolation Forest anomaly detection and interactive reporting. Advanced reporting changes are under review in [PR #2](https://github.com/arunsinghdarbar1-droid/AI-Data-Quality-Anomaly-Detection/pull/2); they are not presented as merged or released. |
 | [Multiagent Travel Planner](https://github.com/arunsinghdarbar1-droid/multiagent-travel-planner) | Offline budget-constrained itinerary optimization using deterministic Python agents; includes accounting and capacity regression tests. |
-| [Iris Flower Classifier](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier) | Predicts the flower species from four measurements using a Random Forest. |
+| [Iris Flower Classifier](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier) | Predicts flower species from four measurements using a Random Forest and reproducible stratified evaluation. |
 | [Student Performance Analyzer](https://github.com/arunsinghdarbar1-droid/Student-Performance-Analyzer) | Calculates grades and generates reports from student records. |
-| [Infinity Racers](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash) | A browser racing game with lane changes and nitro boosts. |
-
-
-## Recent work — December 2026
-
-**Data quality intelligence (in development)** — CSV profiling, missing-value and duplicate detection, explainable quality scoring, and unsupervised anomaly detection with Isolation Forest. The initial implementation passed CI; advanced reporting and visualization are under review. Source is not public yet.
+| [Infinity Racers](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash) | A browser racing game with lane changes and nitro boosts; the real-map prototype is documented separately from the root game. |
 
 ## Engineering practices
 
@@ -45,6 +41,7 @@ Each project below links to its source repository, where implementation details 
 
 - Testing how well recommendation systems rank results
 - Building and testing APIs with Python and FastAPI
+- Improving data validation, anomaly detection and export safety
 - Practicing data structures and problem solving
 
 ## 🛠️ Tools I use
@@ -91,4 +88,3 @@ The score combines **70% skill coverage** with **30% text similarity**. If RoleL
 ## 🤝 Connect
 
 I'm open to AI/ML internships and feedback on my projects. [Connect with me on LinkedIn](https://www.linkedin.com/in/arunsinghpanwar1/).
-

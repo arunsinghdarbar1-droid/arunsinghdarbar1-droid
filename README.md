@@ -25,7 +25,7 @@ Each project links to its source repository, where implementation details and av
 
 | Project | Engineering focus |
 | --- | --- |
-| [AI Data Quality & Anomaly Detection](https://github.com/arunsinghdarbar1-droid/AI-Data-Quality-Anomaly-Detection) | CSV profiling, data-quality checks, Isolation Forest anomaly detection and interactive reporting. Advanced reporting changes are under review in [PR #2](https://github.com/arunsinghdarbar1-droid/AI-Data-Quality-Anomaly-Detection/pull/2); they are not presented as merged or released. |
+| AI Data Quality & Anomaly Detection *(private development; not publicly accessible yet)* | CSV profiling, data-quality checks and Isolation Forest anomaly detection. This project is intentionally not linked as a public portfolio deliverable until its repository is released. |
 | [Multiagent Travel Planner](https://github.com/arunsinghdarbar1-droid/multiagent-travel-planner) | Offline budget-constrained itinerary optimization using deterministic Python agents; includes accounting and capacity regression tests. |
 | [Iris Flower Classifier](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier) | Predicts flower species from four measurements using a Random Forest and reproducible stratified evaluation. |
 | [Student Performance Analyzer](https://github.com/arunsinghdarbar1-droid/Student-Performance-Analyzer) | Calculates grades and generates reports from student records. |

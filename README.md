@@ -2,6 +2,13 @@
 
 **B.Tech in Artificial Intelligence & Machine Learning · Aspiring AI/ML Engineer**
 
+[![RoleLens tests](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher/actions/workflows/rolelens.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher/actions/workflows/rolelens.yml)
+[![Movie recommender tests](https://github.com/arunsinghdarbar1-droid/Hybrid-AI-Movie-Recommendation-System/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/Hybrid-AI-Movie-Recommendation-System/actions/workflows/ci.yml)
+[![Iris classifier tests](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier/actions/workflows/tests.yml)
+[![Travel planner tests](https://github.com/arunsinghdarbar1-droid/multiagent-travel-planner/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/multiagent-travel-planner/actions/workflows/tests.yml)
+[![Student analyzer tests](https://github.com/arunsinghdarbar1-droid/Student-Performance-Analyzer/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/Student-Performance-Analyzer/actions/workflows/tests.yml)
+[![Infinity Racers tests](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash/actions/workflows/tests.yml)
+
 <img src="assets/intro.svg" width="100%" alt="Python, machine learning and recommender systems">
 
 I’m Arun, an AI/ML student from Madhya Pradesh. I build reproducible Python applications for recommendation systems, machine learning and data analysis, with an emphasis on explainable results and automated testing. I’m looking for AI/ML internship opportunities.

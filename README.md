@@ -4,7 +4,7 @@
 
 I build Python projects around machine learning, recommendation systems, data analysis and practical applications. I focus on reproducible projects with clear documentation and tests.
 
-[![RoleLens tests](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher/actions/workflows/rolelens.yml/badge.svg?branch=main)](https://github.com/arunsinghdar1-droid/AI-Resume-Analyzer-Job-Matcher/actions/workflows/rolelens.yml)
+[![RoleLens tests](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher/actions/workflows/rolelens.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher/actions/workflows/rolelens.yml)
 [![Movie recommender tests](https://github.com/arunsinghdarbar1-droid/Hybrid-AI-Movie-Recommendation-System/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/Hybrid-AI-Movie-Recommendation-System/actions/workflows/ci.yml)
 [![Iris classifier tests](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier/actions/workflows/tests.yml)
 [![Travel planner tests](https://github.com/arunsinghdarbar1-droid/multiagent-travel-planner/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/multiagent-travel-planner/actions/workflows/tests.yml)
@@ -36,6 +36,7 @@ An offline, budget-constrained itinerary planner built with deterministic Python
 ### More projects
 - [Iris Flower Classifier](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier) — Random Forest classification with stratified evaluation.
 - [Student Performance Analyzer](https://github.com/arunsinghdarbar1-droid/Student-Performance-Analyzer) — desktop app for student records, grades and reports.
+- [Connect Social Feed](https://github.com/arunsinghdarbar1-droid/fb-clone-website) — responsive local-only feed with posts, likes, comments and search; PR #1 is under review, with no backend or real authentication.
 - [Infinity Racers: Speed Clash](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash) — browser-based arcade racing game.
 
 ## RoleLens workflow

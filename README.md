@@ -2,11 +2,14 @@
 
 **B.Tech Artificial Intelligence & Machine Learning student | Aspiring AI/ML Engineer**
 
-I build Python projects around machine learning, recommendation systems, data analysis and practical applications. I enjoy turning concepts into reproducible projects with clear documentation and tests.
+I build Python projects around machine learning, recommendation systems, data analysis and practical applications. I focus on reproducible projects with clear documentation and tests.
 
 [![RoleLens tests](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher/actions/workflows/rolelens.yml/badge.svg?branch=main)](https://github.com/arunsinghdar1-droid/AI-Resume-Analyzer-Job-Matcher/actions/workflows/rolelens.yml)
 [![Movie recommender tests](https://github.com/arunsinghdarbar1-droid/Hybrid-AI-Movie-Recommendation-System/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/Hybrid-AI-Movie-Recommendation-System/actions/workflows/ci.yml)
 [![Iris classifier tests](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier/actions/workflows/tests.yml)
+[![Travel planner tests](https://github.com/arunsinghdarbar1-droid/multiagent-travel-planner/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/multiagent-travel-planner/actions/workflows/tests.yml)
+[![Student analyzer tests](https://github.com/arunsinghdarbar1-droid/Student-Performance-Analyzer/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/Student-Performance-Analyzer/actions/workflows/tests.yml)
+[![Infinity Racers tests](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash/actions/workflows/tests.yml)
 
 📍 Madhya Pradesh, India · [LinkedIn](https://www.linkedin.com/in/arunsinghpanwar1/) · [All repositories](https://github.com/arunsinghdarbar1-droid?tab=repositories)
 
@@ -34,6 +37,17 @@ An offline, budget-constrained itinerary planner built with deterministic Python
 - [Iris Flower Classifier](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier) — Random Forest classification with stratified evaluation.
 - [Student Performance Analyzer](https://github.com/arunsinghdarbar1-droid/Student-Performance-Analyzer) — desktop app for student records, grades and reports.
 - [Infinity Racers: Speed Clash](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash) — browser-based arcade racing game.
+
+## RoleLens workflow
+
+```mermaid
+flowchart LR
+    A[Resume upload] --> B[Extract profile fields]
+    B --> C[Review extracted skills]
+    C --> D[Compare with job descriptions]
+    D --> E[Skill coverage + text similarity]
+    E --> F[Rank matches and show skill gaps]
+```
 
 ## Tech stack
 

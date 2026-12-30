@@ -1,97 +1,66 @@
 # Hi, I'm Arun Singh Panwar 👋
 
-**B.Tech in Artificial Intelligence & Machine Learning · Aspiring AI/ML Engineer**
+**B.Tech Artificial Intelligence & Machine Learning student | Aspiring AI/ML Engineer**
 
-[![RoleLens tests](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher/actions/workflows/rolelens.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher/actions/workflows/rolelens.yml)
+I build Python projects around machine learning, recommendation systems, data analysis and practical applications. I enjoy turning concepts into reproducible projects with clear documentation and tests.
+
+[![RoleLens tests](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher/actions/workflows/rolelens.yml/badge.svg?branch=main)](https://github.com/arunsinghdar1-droid/AI-Resume-Analyzer-Job-Matcher/actions/workflows/rolelens.yml)
 [![Movie recommender tests](https://github.com/arunsinghdarbar1-droid/Hybrid-AI-Movie-Recommendation-System/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/Hybrid-AI-Movie-Recommendation-System/actions/workflows/ci.yml)
 [![Iris classifier tests](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier/actions/workflows/tests.yml)
-[![Travel planner tests](https://github.com/arunsinghdarbar1-droid/multiagent-travel-planner/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/multiagent-travel-planner/actions/workflows/tests.yml)
-[![Student analyzer tests](https://github.com/arunsinghdarbar1-droid/Student-Performance-Analyzer/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/Student-Performance-Analyzer/actions/workflows/tests.yml)
-[![Infinity Racers tests](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash/actions/workflows/tests.yml)
 
-<img src="assets/intro.svg" width="100%" alt="Python, machine learning and recommender systems">
+📍 Madhya Pradesh, India · [LinkedIn](https://www.linkedin.com/in/arunsinghpanwar1/) · [All repositories](https://github.com/arunsinghdarbar1-droid?tab=repositories)
 
-I’m Arun, an AI/ML student from Madhya Pradesh. I build reproducible Python applications for recommendation systems, machine learning and data analysis, with an emphasis on explainable results and automated testing. I’m looking for AI/ML internship opportunities.
+## Featured projects
 
-[LinkedIn](https://www.linkedin.com/in/arunsinghpanwar1/) · [Repositories](https://github.com/arunsinghdarbar1-droid?tab=repositories) · [GitHub automation](https://github.com/arunsinghdarbar1-droid/arunsinghdarbar1-droid/blob/main/bot.py)
+### 1. [RoleLens — Resume Analyzer & Job Matcher](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher)
+A local resume and job-matching workspace. It extracts resume information, compares skills and text against job descriptions, and highlights possible skill gaps.
+- Python application with document parsing and a browser-based experience
+- TF-IDF cosine similarity and skill-coverage scoring
+- Automated unit and browser tests
 
-## Selected engineering projects
+### 2. [Hybrid AI Movie Recommendation System](https://github.com/arunsinghdarbar1-droid/Hybrid-AI-Movie-Recommendation-System)
+A hybrid recommender combining content-based similarity with collaborative filtering.
+- TF-IDF, cosine similarity and truncated SVD
+- FastAPI backend and Streamlit dashboard
+- Ranking evaluation with Hit Rate@10 and NDCG@10
 
-**Recommendation systems · Applied machine learning · Data quality · Python applications**
+### 3. [Multiagent Travel Planner](https://github.com/arunsinghdarbar1-droid/multiagent-travel-planner)
+An offline, budget-constrained itinerary planner built with deterministic Python agents.
+- Budget accounting and activity selection
+- Multi-day itinerary generation
+- Regression tests for budget and capacity rules
 
-Each project links to its source repository, where implementation details and available tests can be reviewed.
+### More projects
+- [Iris Flower Classifier](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier) — Random Forest classification with stratified evaluation.
+- [Student Performance Analyzer](https://github.com/arunsinghdarbar1-droid/Student-Performance-Analyzer) — desktop app for student records, grades and reports.
+- [Infinity Racers: Speed Clash](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash) — browser-based arcade racing game.
 
-## 📌 Featured projects
+## Tech stack
 
-<p align="center">
-<a href="https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher"><img width="49%" src="assets/lens.svg" alt="RoleLens resume analyzer"></a>
-<a href="https://github.com/arunsinghdarbar1-droid/Hybrid-AI-Movie-Recommendation-System"><img width="49%" src="assets/movie.svg" alt="Hybrid movie recommender"></a>
-</p>
-
-[Explore the ranking evaluation](https://github.com/arunsinghdarbar1-droid/Hybrid-AI-Movie-Recommendation-System/blob/main/evaluate.py) · [View RoleLens browser tests](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher/blob/main/browser_test.py)
-
-| Project | Engineering focus |
+| Area | Tools and concepts |
 | --- | --- |
-| AI Data Quality & Anomaly Detection *(private development; not publicly accessible yet)* | CSV profiling, data-quality checks and Isolation Forest anomaly detection. This project is intentionally not linked as a public portfolio deliverable until its repository is released. |
-| [Multiagent Travel Planner](https://github.com/arunsinghdarbar1-droid/multiagent-travel-planner) | Offline budget-constrained itinerary optimization using deterministic Python agents; includes accounting and capacity regression tests. |
-| [Iris Flower Classifier](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier) | Predicts flower species from four measurements using a Random Forest and reproducible stratified evaluation. |
-| [Student Performance Analyzer](https://github.com/arunsinghdarbar1-droid/Student-Performance-Analyzer) | Calculates grades and generates reports from student records. |
-| [Infinity Racers](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash) | A browser racing game with lane changes and nitro boosts; the real-map prototype is documented separately from the root game. |
-
-## Engineering practices
-
-- Feature branches and pull requests for incremental development.
-- Regression tests for input validation and core application behavior.
-- Reproducible evaluation and explicit limitations for ML models.
-
-## 🔭 Current focus
-
-- Testing how well recommendation systems rank results
-- Building and testing APIs with Python and FastAPI
-- Improving data validation, anomaly detection and export safety
-- Practicing data structures and problem solving
-
-## 🛠️ Tools I use
-
-<img width="65%" src="assets/stack.svg" alt="Python, NumPy, pandas, scikit-learn, FastAPI, JavaScript, Git and GitHub Actions">
-
-| Area | Tools |
-| --- | --- |
-| Programming | Python, JavaScript |
-| Data analysis | NumPy, pandas |
-| Machine learning | scikit-learn, Isolation Forest, TF-IDF, cosine similarity, truncated SVD |
+| Languages | Python, JavaScript |
+| Data | NumPy, pandas |
+| Machine learning | scikit-learn, TF-IDF, cosine similarity, truncated SVD |
 | Apps and APIs | FastAPI, Streamlit, Tkinter |
-| Testing and automation | pytest, Playwright, GitHub Actions |
+| Testing and workflow | pytest, unittest, Playwright, Git, GitHub Actions |
 
-### How RoleLens matches a resume to jobs
+## Current learning focus
 
-I built [RoleLens](https://github.com/arunsinghdarbar1-droid/AI-Resume-Analyzer-Job-Matcher) to help applicants see why a role matches their skills. Users can review details extracted from a PDF, DOCX or TXT resume, then compare their profile with sample roles or paste a real job description.
+- Strengthening Python, data structures and problem solving
+- Understanding machine learning fundamentals and model evaluation
+- Building reliable APIs and data-driven applications
+- Improving testing, documentation and deployment practices
 
-```mermaid
-flowchart TD
-    A[Upload a resume] --> B[Review auto-filled profile]
-    B --> C[Compare profile with job descriptions]
-    C --> D[Skill coverage]
-    C --> E[TF-IDF cosine similarity]
-    D --> F[Rank job matches]
-    E --> F
-    F --> G[Show skill gaps and practice ideas]
-```
+## Engineering approach
 
-The score combines **70% skill coverage** with **30% text similarity**. If RoleLens recognizes no skills in a job description, it uses text similarity alone.
+- Prefer reproducible experiments and clearly stated limitations.
+- Add tests for important application behaviour and edge cases.
+- Keep sample data synthetic and avoid committing personal or sensitive data.
+- Document setup steps so projects can be run locally.
 
-**Example** — A profile lists Python, SQL, Excel and Power BI. If a Data Analyst role also asks for statistics, RoleLens highlights that gap and suggests a practice project.
+## Connect
 
-## Portfolio activity
+I'm learning, building and looking for opportunities to grow through AI/ML projects and collaboration.
 
-[Browse merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+user%3Aarunsinghdarbar1-droid) · [Explore repositories](https://github.com/arunsinghdarbar1-droid?tab=repositories)
-
-## 📚 Learning roadmap
-
-- Compare ranking methods on the same set of held-out ratings.
-- Test resume parsing across different layouts and document formats.
-- Practice explaining model decisions with small, reproducible examples.
-
-## 🤝 Connect
-
-I'm open to AI/ML internships and feedback on my projects. [Connect with me on LinkedIn](https://www.linkedin.com/in/arunsinghpanwar1/).
+[Connect on LinkedIn](https://www.linkedin.com/in/arunsinghpanwar1/) · [Explore my repositories](https://github.com/arunsinghdarbar1-droid?tab=repositories)

@@ -36,6 +36,7 @@ Each project links to its source repository, where implementation details and av
 | [Multiagent Travel Planner](https://github.com/arunsinghdarbar1-droid/multiagent-travel-planner) | Offline budget-constrained itinerary optimization using deterministic Python agents; includes accounting and capacity regression tests. |
 | [Iris Flower Classifier](https://github.com/arunsinghdarbar1-droid/AI-Iris-Flower-Classifier) | Predicts flower species from four measurements using a Random Forest and reproducible stratified evaluation. |
 | [Student Performance Analyzer](https://github.com/arunsinghdarbar1-droid/Student-Performance-Analyzer) | Calculates grades and generates reports from student records. |
+| [Connect Social Feed](https://github.com/arunsinghdarbar1-droid/fb-clone-website) *(PR under review)* | Responsive vanilla-JavaScript feed prototype with local posts, likes, comments, search and Node.js unit tests; no backend or real authentication. |
 | [Infinity Racers](https://github.com/arunsinghdarbar1-droid/Infinity-Racers-Speed-Clash) | A browser racing game with lane changes and nitro boosts; the real-map prototype is documented separately from the root game. |
 
 ## Engineering practices
